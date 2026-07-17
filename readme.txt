@@ -1,4 +1,4 @@
-=== Journal Archive System ===
+=== Journal Articles ===
 Contributors: noel, deizi
 Tags: journal, articles, academic, publications, doi
 Requires at least: 6.5
