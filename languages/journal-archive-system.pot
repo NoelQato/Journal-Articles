@@ -1,0 +1,528 @@
+# Translation template for Journal Archive System.
+# Copyright (C) 2026 Noel & Deizi
+# This file is distributed under the same license as the Journal Archive System package.
+# Noel & Deizi, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Journal Archive System 1.0.0\n"
+"Report-Msgid-Bugs-To: https://example.com/journal-archive-system\n"
+"POT-Creation-Date: 2026-07-17 07:09+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Domain: journal-archive-system\n"
+
+#: includes/class-jas-journal-archive-system.php:61
+#: includes/class-jas-journal-archive-system.php:71
+msgid "Journal Articles"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:62
+msgid "Journal Article"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:63
+msgid "Add New Article"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:64
+msgid "Add New Journal Article"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:65
+msgid "Edit Journal Article"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:66
+msgid "New Journal Article"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:67
+msgid "View Journal Article"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:68
+msgid "Search Journal Articles"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:69
+msgid "No journal articles found."
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:70
+msgid "No journal articles found in Trash."
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:98
+msgid "Volumes"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:99
+msgid "Volume"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:121
+msgid "Journal Article Details"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:154
+msgid "Select PDF"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:155
+msgid "Use this PDF"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:156
+msgid "Select Secondary / Other Image"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:157
+msgid "Use this image"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:158
+#: includes/class-jas-journal-archive-system.php:371
+msgid "No image"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:278
+msgid "Authors"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:280
+msgid ""
+"Use semicolons to separate multiple authors for the most accurate author "
+"archive links."
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:283
+msgid "Article Type Badge"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:287
+#: includes/class-jas-journal-archive-system.php:662
+#: includes/class-jas-journal-archive-system.php:1562
+#: templates/single-journal_article.php:89
+#: templates/single-journal_article.php:179
+msgid "Abstract"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:291
+#: includes/class-jas-journal-archive-system.php:657
+#: includes/class-jas-journal-archive-system.php:753
+#: includes/class-jas-journal-archive-system.php:1556
+#: templates/single-journal_article.php:97
+msgid "DOI"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:295
+#: includes/class-jas-journal-archive-system.php:1552
+#: templates/single-journal_article.php:66
+#: templates/single-journal_article.php:98
+msgid "ISSN"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:297
+msgid "Use the format 1234-5678. The last character may also be X."
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:300
+msgid "Page Numbers"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:304
+msgid "Issue Label"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:308
+msgid "Issue Full Label"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:312
+#: includes/class-jas-journal-archive-system.php:770
+msgid "Volume Number"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:314
+msgid ""
+"Saving a volume number will sync the matching Volume taxonomy term "
+"automatically."
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:317
+#: includes/class-jas-journal-archive-system.php:779
+msgid "Issue Number"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:321
+msgid "Publication Month"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:325
+msgid "Publication Year"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:329
+msgid "Received Date"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:333
+msgid "Accepted Date"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:337
+#: includes/class-jas-journal-archive-system.php:757
+msgid "Published Date"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:341
+msgid "Issue Display Order"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:343
+msgid "Lower numbers appear first inside the issue listing."
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:346
+msgid "Open Access Label"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:348
+msgid "Yes"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:349
+msgid "No"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:353
+#: includes/class-jas-journal-archive-system.php:675
+#: includes/class-jas-journal-archive-system.php:761
+#: includes/class-jas-journal-archive-system.php:1569
+#: templates/single-journal_article.php:100
+#: templates/single-journal_article.php:109
+#: templates/single-journal_article.php:180
+msgid "Keywords"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:355
+msgid "Enter multiple keywords separated by commas."
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:358
+msgid "Article PDF"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:361
+msgid "Choose PDF"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:365
+msgid "Secondary / Other Image"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:377
+msgid "Choose Image"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:378
+msgid "Remove Image"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:380
+msgid ""
+"Use this for a QR code or small square graphic shown on the article page."
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:385
+#: templates/single-journal_article.php:123
+#: templates/single-journal_article.php:184
+msgid "References"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:386
+msgid "Enter one or more references, preserving line breaks as needed."
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:455
+#: includes/class-jas-journal-archive-system.php:652
+#: includes/class-jas-journal-archive-system.php:1550
+msgid "Issue"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:456
+#: includes/class-jas-journal-archive-system.php:653
+#: includes/class-jas-journal-archive-system.php:1551
+msgid "Pages"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:457
+msgid "Access"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:472
+#: includes/class-jas-journal-archive-system.php:639
+#: includes/class-jas-journal-archive-system.php:1540
+#: templates/single-journal_article.php:44
+msgid "Open Access"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:472
+msgid "Restricted"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:522
+msgid "Past Issues"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:523
+msgid "JPASE Journal Archive"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:524
+msgid "Browse articles by publication year, volume, and issue."
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:535
+#: includes/class-jas-journal-archive-system.php:1461
+#: includes/class-jas-journal-archive-system.php:1510
+#: templates/archive-journal_article.php:49
+#: templates/archive-journal_article.php:96
+msgid "No journal articles are available in the archive yet."
+msgstr ""
+
+#. translators: %d: number of articles in the year group.
+#: includes/class-jas-journal-archive-system.php:566
+#, php-format
+msgid "%d article"
+msgid_plural "%d articles"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-jas-journal-archive-system.php:620
+#: includes/class-jas-journal-archive-system.php:1523
+msgid "No journal articles were found for this issue."
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:637
+#: includes/class-jas-journal-archive-system.php:1538
+#: templates/single-journal_article.php:43
+msgid "Research Article"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:654
+#: includes/class-jas-journal-archive-system.php:1553
+#: templates/single-journal_article.php:63
+msgid "Received"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:655
+#: includes/class-jas-journal-archive-system.php:1554
+#: templates/single-journal_article.php:64
+msgid "Accepted"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:656
+#: includes/class-jas-journal-archive-system.php:1555
+#: templates/single-journal_article.php:65
+msgid "Published"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:667
+#: includes/class-jas-journal-archive-system.php:1564
+msgid "Show More"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:684
+#: includes/class-jas-journal-archive-system.php:1577
+#: templates/single-journal_article.php:78
+#: templates/single-journal_article.php:163
+msgid "Download PDF"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:688
+#: includes/class-jas-journal-archive-system.php:1582
+msgid "View Online"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:745
+msgid "Title"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:749
+msgid "Author"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:762
+msgid "keyword one, keyword two"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:772
+msgid "All volumes"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:781
+msgid "All issues"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:789
+msgid "Filter Articles"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:790
+msgid "Reset"
+msgstr ""
+
+#. translators: %s: author name.
+#: includes/class-jas-journal-archive-system.php:1204
+#, php-format
+msgid "Articles by author %s"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:1207
+msgid "Articles by author"
+msgstr ""
+
+#. translators: 1: volume number, 2: issue number, 3: publication month, 4: publication year.
+#: includes/class-jas-journal-archive-system.php:1216
+#, php-format
+msgid "Volume %1$s, Issue %2$s, %3$s %4$s"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:1227
+#: includes/class-jas-journal-archive-system.php:1499
+#: templates/archive-journal_article.php:85
+msgid "Journal Archive"
+msgstr ""
+
+#. translators: %s: volume number.
+#: includes/class-jas-journal-archive-system.php:1341
+#, php-format
+msgid "Volume %s"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:1341
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:1458
+#: templates/archive-journal_article.php:26
+#: templates/archive-journal_article.php:46
+#: templates/single-journal_article.php:33
+msgid "Archive"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:1557
+#: templates/single-journal_article.php:71
+msgid "Downloads"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:1558
+#: templates/single-journal_article.php:70
+msgid "Views"
+msgstr ""
+
+#. translators: %d: volume number.
+#: includes/class-jas-journal-archive-system.php:1857
+#: includes/class-jas-journal-archive-system.php:1912
+#, php-format
+msgid "Volume %d"
+msgstr ""
+
+#. translators: %d: issue number.
+#: includes/class-jas-journal-archive-system.php:1897
+#, php-format
+msgid "Issue %d"
+msgstr ""
+
+#: includes/class-jas-journal-archive-system.php:1933
+msgid "Issue Unassigned"
+msgstr ""
+
+#: templates/archive-journal_article.php:23
+#: templates/single-journal_article.php:30
+msgid "Breadcrumbs"
+msgstr ""
+
+#: templates/archive-journal_article.php:24
+#: templates/single-journal_article.php:31
+msgid "Home"
+msgstr ""
+
+#: templates/single-journal_article.php:45
+msgid "Peer-Reviewed"
+msgstr ""
+
+#: templates/single-journal_article.php:83
+msgid "Share This Article"
+msgstr ""
+
+#: templates/single-journal_article.php:95
+msgid "Published in"
+msgstr ""
+
+#: templates/single-journal_article.php:99
+msgid "Page(s)"
+msgstr ""
+
+#: templates/single-journal_article.php:101
+msgid "Creative Commons"
+msgstr ""
+
+#: templates/single-journal_article.php:102
+msgid ""
+"This is an Open Access article distributed under the Creative Commons "
+"Attribution 4.0 International License."
+msgstr ""
+
+#: templates/single-journal_article.php:103
+msgid "Copyright"
+msgstr ""
+
+#: templates/single-journal_article.php:132
+msgid "Article navigation"
+msgstr ""
+
+#: templates/single-journal_article.php:135
+msgid "Previous article"
+msgstr ""
+
+#: templates/single-journal_article.php:140
+msgid "Next article"
+msgstr ""
+
+#: templates/single-journal_article.php:156
+msgid "Set a featured image on the article to show the journal cover here."
+msgstr ""
+
+#: templates/single-journal_article.php:168
+msgid "Submit an Article"
+msgstr ""
+
+#: templates/single-journal_article.php:173
+msgid "Sections"
+msgstr ""
+
+#: templates/single-journal_article.php:174
+msgid "Figures"
+msgstr ""
+
+#: templates/single-journal_article.php:175
+msgid "APA Citation"
+msgstr ""
+
+#: templates/single-journal_article.php:189
+msgid "No figures found."
+msgstr ""
+
+#: templates/single-journal_article.php:205
+msgid "APA citation data is not available for this article yet."
+msgstr ""
